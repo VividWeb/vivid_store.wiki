@@ -1,1 +1,1 @@
-Welcome to the vivid_store wiki!
+Vivid Store is a FREE eCommerce system for Concrete5. 

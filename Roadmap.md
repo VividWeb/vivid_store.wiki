@@ -1,20 +1,20 @@
-## Version 3.1
-
-* ~~Shipping Clerk - add boxes that you use in your shipping process to help calculated shipping methods estimate rates~~
-* ~~Developer love - Code Cleanup and moving all classes/objects to Doctrine ORM~~
-* ~~Per Product shipping modifiers~~ (moved to 3.2)
-* ~~Revised Discounts and Interface~~ (moved to 3.2)
-* ~~Add Promo Code to checkout page rather than just cart~~ (moved to 3.2)
-
 ## Version 3.2
 
-* Move Cart to database
-* SKU/Quantity/Price per Product Options
-* More configurable product page (select page template, and product block template from product page)
-* Additional Included Product Block Templates
-* Import tool
-* Per Product shipping modifiers
-* Revised Discounts and Interface
+* Add Customer email address to notification emails
+* Add sold out label to product list
+* Add image slider to quickview
+* Add sort options for the end-user on product lists
+* Add "Frequently added option sets"
+* Name your own Price & Tiered Pricing
+* Discount Re-write to new Promotion Tool
+* Dashboard product/order/promotion sorting
+
+## Version 3.3
+
+* CSV Import
+* Breadcrumb block for store products to trace the faux categories/groups.
+* Change the starting Order #
+* Move Cart to Database
 
 ## Version 4.0
 
@@ -24,3 +24,4 @@
 ** Review Previous Orders
 * Configurable Checkout Sections
 ** Allow Developers to add Checkout Sections easily.
+* Process refunds from within the dashboard.
